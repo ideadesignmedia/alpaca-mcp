@@ -31,7 +31,6 @@ async function main() {
 
   try {
     await startServer(args);
-    console.log("alpaca-mcp ready on stdio");
   } catch (e: any) {
     console.error(e?.message || String(e));
     process.exit(1);
